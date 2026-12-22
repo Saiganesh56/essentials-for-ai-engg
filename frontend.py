@@ -38,7 +38,7 @@ def display_response(): # Defines the function that draws past chat bubbles.
                
 def layout():
         st.title("  what you like to know ? ",text_alignment="center")
-        st.write(" Ask any quary !")
+        st.write(" Ask any query  !")
         display_response()
         handling_user_input()
         
